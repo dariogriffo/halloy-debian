@@ -1,0 +1,22 @@
+Source: halloy
+Section: net
+Priority: optional
+Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Homepage: https://halloy.chat
+Package: halloy
+Version: halloy_VERSION-BUILD_VERSION~griffo
+Architecture: SUPPORTED_ARCHITECTURES
+Depends: HALLOY_DEPENDS
+Suggests: gnome-keyring
+Description: modern IRC client with a native GUI, written in Rust
+ Halloy is an open-source IRC client built with the Iced GUI toolkit. It
+ supports multiple servers, split panes and pop-out windows, IRCv3
+ capabilities (SASL, chathistory, message tags, typing notifications),
+ DCC file transfers, highlights, desktop notifications, themes and a TOML
+ configuration that can be edited from inside the app.
+ .
+ The command is halloy. It runs on X11 and Wayland, rendering with Vulkan or
+ OpenGL where available and in software otherwise. Halloy can tell you when
+ a new release is out; updates come through apt. Server passwords can be
+ kept in a Secret Service keyring (password_keyring), which a desktop
+ session provides.
